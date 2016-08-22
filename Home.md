@@ -1,4 +1,4 @@
-Welcome to my Computer-Science-212 2016 wiki!
+# Welcome to my Computer-Science-212 2016 wiki! where I will be sharing algorithms I have done during my Computer Science course  
 
 1) [Dynamic Programming](https://github.com/TheJustinGreen/Computer-Science-212/wiki/Dynamic Programming)
 
