@@ -1,6 +1,6 @@
 Welcome to my Computer-Science-212 2016 wiki!
 
-1) Dynamic Programming
+1) [Dynamic Programming](https://github.com/TheJustinGreen/Computer-Science-212/wiki/Dynamic Programming)
 
 2)Searching
 
