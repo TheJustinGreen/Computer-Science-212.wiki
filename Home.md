@@ -10,3 +10,5 @@ Welcome to my Computer-Science wiki! where I will be sharing algorithms I have d
 3) [Sorting Algorithms](https://github.com/TheJustinGreen/Computer-Science-212/wiki/Sorting Algorithms)
 
 4) [Data Structures](https://github.com/TheJustinGreen/Computer-Science-212/wiki/Data Structures)
+
+5) [Recursion](https://github.com/TheJustinGreen/Computer-Science-212/wiki/Recursion)
