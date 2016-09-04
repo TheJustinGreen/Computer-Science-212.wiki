@@ -12,3 +12,5 @@ Welcome to my Computer-Science wiki! where I will be sharing algorithms I have d
 4) [Data Structures](https://github.com/TheJustinGreen/Computer-Science-212/wiki/Data Structures)
 
 5) [Recursion](https://github.com/TheJustinGreen/Computer-Science-212/wiki/Recursion)
+
+6) [Pattern Matching](https://github.com/TheJustinGreen/Computer-Science-212/wiki/Pattern Matching)
